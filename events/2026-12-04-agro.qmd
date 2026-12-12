@@ -1,0 +1,65 @@
+---
+title: "Пятница с ЦЦИ: Агро"
+date: 2026-12-04
+date-format: long
+include-in-header:
+  text: |
+    <style>
+    body[data-bs-offset] {
+      padding-top: attr(data-bs-offset px, 72px) !important;
+    }
+    main #title-block-header {
+      display: block;
+      padding-block-start: 1.25rem !important;
+    }
+    #title-block-header h1.title {
+      opacity: 1 !important;
+    }
+    #title-block-header .description {
+      display: none;
+    }
+    </style>
+---
+
+[Смотреть запись вебинара в VK Видео](https://vkvideo.ru/video/playlist/-227681629_18)
+
+Сложности с логистикой в Азово-Черноморском бассейне круто поменяли экспортные маршруты зерна. Эксперты ЦЦИ и Центра экономического прогнозирования обсудят, куда, как и за сколько сегодня продается российское зерно, а также поделятся прогнозами на следующий сезон.
+
+Приглашаем обсудить:
+
+- Каким будет урожай зерна и как его вывезти?
+- Почем нынче пшеница?
+- Железные ли дороги российского зерна?
+- АЧБ вне игры, Балтика заХЛЕБывается, Каспий задирает ставки до небес.
+
+**Модератор:** Дарья Снитко — Вице-Президент Аналитического департамента Газпромбанка
+
+**Спикеры:**
+
+- Екатерина Захарова — старший аналитик ЦЦИ
+- Роман Шагалов — старший аналитик ЦЦИ
+- Дарья Медянец — аналитик ЦЦИ
+
+## Часть 1. Каким будет урожай и как его вывезти?
+
+<iframe title="Часть 1. Каким будет урожай и как его вывезти?" src="https://vkvideo.ru/video_ext.php?oid=-227681629&amp;id=456239122&amp;hd=2" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock" allowfullscreen></iframe>
+
+[Смотреть часть 1 в VK Видео](https://vkvideo.ru/video-227681629_456239122)
+
+## Часть 2. Новая география экспорта российской пшеницы. А что с ценами?
+
+<iframe title="Часть 2. Новая география экспорта российской пшеницы. А что с ценами?" src="https://vkvideo.ru/video_ext.php?oid=-227681629&amp;id=456239123&amp;hd=2" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock" allowfullscreen></iframe>
+
+[Смотреть часть 2 в VK Видео](https://vkvideo.ru/video-227681629_456239123)
+
+## Часть 3. Самое главное – что зерно вывозится, но какой ценой?
+
+<iframe title="Часть 3. Самое главное – что зерно вывозится, но какой ценой?" src="https://vkvideo.ru/video_ext.php?oid=-227681629&amp;id=456239124&amp;hd=2" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock" allowfullscreen></iframe>
+
+[Смотреть часть 3 в VK Видео](https://vkvideo.ru/video-227681629_456239124)
+
+## Часть 4. Рост не на проценты, а в разы
+
+<iframe title="Часть 4. Рост не на проценты, а в разы" src="https://vkvideo.ru/video_ext.php?oid=-227681629&amp;id=456239125&amp;hd=2" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock" allowfullscreen></iframe>
+
+[Смотреть часть 4 в VK Видео](https://vkvideo.ru/video-227681629_456239125)

@@ -1,0 +1,63 @@
+---
+title: "Пятница с ЦЦИ: Газ и химия"
+date: 2026-12-04
+date-format: long
+include-in-header:
+  text: |
+    <style>
+    body[data-bs-offset] {
+      padding-top: attr(data-bs-offset px, 72px) !important;
+    }
+    main #title-block-header {
+      display: block;
+      padding-block-start: 1.25rem !important;
+    }
+    #title-block-header h1.title {
+      opacity: 1 !important;
+    }
+    #title-block-header .description {
+      display: none;
+    }
+    </style>
+---
+
+В уходящем году на мировом рынке газа сломалось ВСЁ. Потребители газа в полной мере ощутили дефицит и боролись за каждый свободный танкер с СПГ. Эксперты Центра ценовых индексов и Центра экономического прогнозирования оценят влияние потери Катара на мировой рынок газа и химии, а также поделятся ожиданиями на 2027 год.
+
+Обсудили:
+
+- Азия vs Европа. Кому газ нужнее?
+- Есть ли жизнь на рынке газа без Катара?
+- Надолго ли цены на газ останутся четырехзначными?
+- Как рынок удобрений прожил 2026 г. без Катара, но с СВАМ?
+
+**Модератор:** Наталья Порохова – начальник ЦЦИ
+
+**Спикеры:**
+
+- Нина Адамова – директор Центра экономического прогнозирования Газпромбанка
+- Вадим Пугач – старший аналитик Центра экономического прогнозирования Газпромбанка
+- Диана Сошникова – аналитик ЦЦИ
+
+## Часть 1. Как мировой рынок пережил потерю Катара
+
+<iframe title="Часть 1. Как мировой рынок пережил потерю Катара" src="https://vkvideo.ru/video_ext.php?oid=-227681629&amp;id=456239116&amp;hd=2" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock" allowfullscreen></iframe>
+
+[Смотреть часть 1 в VK Видео](https://vkvideo.ru/video-227681629_456239116)
+
+## Часть 2. Азия потеряла крупнейшего поставщика газа, но обвала импорта не случилось
+
+<iframe title="Часть 2. Азия потеряла крупнейшего поставщика газа, но обвала импорта не случилось" src="https://vkvideo.ru/video_ext.php?oid=-227681629&amp;id=456239117&amp;hd=2" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock" allowfullscreen></iframe>
+
+[Смотреть часть 2 в VK Видео](https://vkvideo.ru/video-227681629_456239117)
+
+## Часть 3. Европа грустит
+
+<iframe title="Часть 3. Европа грустит" src="https://vkvideo.ru/video_ext.php?oid=-227681629&amp;id=456239118&amp;hd=2" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock" allowfullscreen></iframe>
+
+[Смотреть часть 3 в VK Видео](https://vkvideo.ru/video-227681629_456239118)
+
+## Часть 4. Рынок газа в 2027 г. Экспорт удобрений и почему так вырос их фрахт?
+
+<iframe title="Часть 4. Рынок газа в 2027 г. Экспорт удобрений и почему так вырос их фрахт?" src="https://vkvideo.ru/video_ext.php?oid=-227681629&amp;id=456239119&amp;hd=2" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock" allowfullscreen></iframe>
+
+[Смотреть часть 4 в VK Видео](https://vkvideo.ru/video-227681629_456239119)
