@@ -69,6 +69,10 @@ title-block-banner: false
 
 ![](images/icon-exchange-rates.svg)[Методология валютных курсов](methodology/methodology-exchange-rates.qmd)
 
+### Кодекс поставщика данных
+
+![](images/icon-docs.svg) [Кодекс поставщика данных](<pdf/2026-12 ЦЦИ Кодекс поставщика данных.pdf>)
+
 ### Контакты
 
 *Контакты методологической службы и комплаенса*: [methodology\@pbc-index.ru](mailto:methodology@pbc-index.ru)
