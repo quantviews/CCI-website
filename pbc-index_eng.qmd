@@ -130,9 +130,9 @@ index_plot
 
 ------------------------------------------------------------------------
 
-**PBC Commodity Index change to the previous week: [-1.0 p.]{.my-custom-class style="color:#f6514c;"}** ([**-16.0 p.**]{.my-custom-class style="color:#f6514c;"} over the previous four weeks)
+**PBC Commodity Index change to the previous week: [+3.4 p.]{.my-custom-class style="color:#44bf78;"}** ([**-3.7 p.**]{.my-custom-class style="color:#f6514c;"} over the previous four weeks)
 
-The biggest commodity price changes over the week: Natural Gas: [**-1.6%**]{.my-custom-class style="color:#f6514c;"}, Non-Ferrous Metals: [**-0.3%**]{.my-custom-class style="color:#f6514c;"}
+In the week ending December 4, 2026, the energy price index rose [**5.8%**]{.my-custom-class style="color:#44bf78;"}, while the fertilizer price index fell [**2.7%**]{.my-custom-class style="color:#f6514c;"}.
 
 ```{r, warning = FALSE, echo = FALSE, message = FALSE}
 #f6514c; red
