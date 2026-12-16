@@ -138,6 +138,10 @@ hc
 
 ### [Monthly overview]{.my-custom-class style="color:#1a4afc;"}
 
+December 15, 2026. PBC Container Index. **Rail freight rates pulled the index down**
+
+[December report (in Russian) →](<reports/2026-12 Контейнерный индекс ЦЦИ.pdf>)
+
 November 16, 2026. PBC Container price index. **Container shipping rates from China have hit their ceiling.**
 
 [Monitorng August -\>](reports/2026-08%20Контейнерный%20индекс%20ЦЦИ.pdf)
