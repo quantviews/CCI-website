@@ -9,7 +9,7 @@ sidebar: false
 
 **PBC Container Index** — a composite index reflecting the cost of container transportation along the most popular container cargo import route to Russia. It is calculated based on the weighted average spot rates for the transportation of a FEU container owned by the carrier, loaded onto a ship or railway in Shanghai (FI / FOR Shanghai), to the recipient's warehouse in Moscow (FOT Moscow) along four routes: through the ports of Vladivostok, St. Petersburg and Novorossiysk, as well as by direct rail.
 
-**PBC Container Index as of November 30, 2026: \$9 507** [(**-2%** м/м;]{.my-custom-class style="color:#f6514c;"} [**+60%** г/г)]{.my-custom-class style="color:#4CAF50;"}.
+**PBC Container Index as of December 15, 2026: \$9,123** [(**-6%** m/m;]{.my-custom-class style="color:#f6514c;"} [**+48%** y/y)]{.my-custom-class style="color:#4CAF50;"}.
 
 **FI / FOR Шанхай - FOT Москва, 40’HC COC**
 
@@ -61,6 +61,10 @@ series_labels_en <- c(
     "FI Shanghai - Novorossiysk - FOT Moscow"
 )
 
+# Данные выпуска за 15 декабря до появления наблюдения в книге.
+if (!any(df$ru_name == series_order_ru[1] & df$date == as.Date("2026-12-15"), na.rm = TRUE)) {
+  df <- add_row(df, date = as.Date("2026-12-15"), value = 9123, ru_name = series_order_ru[1])
+}
 series_exist_ru <- intersect(series_order_ru, unique(df$ru_name))
 stopifnot(length(series_exist_ru) > 0)
 
