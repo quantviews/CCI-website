@@ -20,7 +20,6 @@ format:
 ## Результаты опроса: октябрь 2026 г.
 
 ```{r, warning = FALSE, echo = FALSE, message = FALSE}
-library(kableExtra)
 library(knitr)
 #library(rhandsontable)
 library(openxlsx)
@@ -31,9 +30,7 @@ df <- read.xlsx('../xls/ЦЦИ Консенсус по недвижимости.
 df[2,5] <- as.numeric(df[2,5])
 df[6,5] <- as.numeric(df[6,5])
 
-df %>%
-   kbl() %>%
-   kable_styling(bootstrap_options = "hover")
+kable(df, format = "html", table.attr = 'class="table table-hover"')
 
 # kable(df, format='html', table.attr = "class = \"consensus-table\"", digits=1, lable = TRUE) %>%
 #   row_spec(0, color = "#1A4AFC", background = "white", font_size = "larger", bold = TRUE, align = "right")

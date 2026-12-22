@@ -220,7 +220,7 @@ discount_plot
 
 December 2, 2026. PBC Commodity price index. **The Commodity Index declined in November**.
 
-[Materials -\>](reports/2026-11%20PBC%20Commodity%20Index_eng_new.pdf)
+[November report (in Russian) →](<reports/2026-11 Сырьевой индекс ЦЦИ.pdf>)
 
 ### [Methodology]{.my-custom-class style="color:#1a4afc;"}
 
