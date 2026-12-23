@@ -13,6 +13,9 @@ reports/
 R/
 py/
 data/
+!/docs/data/
+/docs/data/*
+!/docs/data/markets-coal.html
 yandex_541414edf937319d.html
 ~$*.xls*
 data/*.xlsx

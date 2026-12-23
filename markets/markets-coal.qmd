@@ -1,5 +1,7 @@
 ---
 title: "Уголь"
+aliases:
+  - /data/markets-coal.html
 sidebar: false
 format: 
   html:
