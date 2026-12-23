@@ -1,0 +1,38 @@
+name: Check pbc-index.ru
+on:
+  push:
+    branches: ['**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+            docs
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install browser
+        run: |
+          npm install --prefix .github/audit --no-save --ignore-scripts playwright@1.62.1
+          .github/audit/node_modules/.bin/playwright install chromium --only-shell
+      - name: Check production pages and links
+        env:
+          CHECK_RELEASE: ${{ github.ref == 'refs/heads/main' }}
+        run: node .github/audit/check.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: site-check
+          path: site-check.json
+          retention-days: 30
+
